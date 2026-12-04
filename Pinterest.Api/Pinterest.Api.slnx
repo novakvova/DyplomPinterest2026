@@ -1,3 +1,6 @@
 <Solution>
   <Project Path="Pinterest.Api/Pinterest.Api.csproj" />
+  <Project Path="Pinterest.Application/Pinterest.Application.csproj" />
+  <Project Path="Pinterest.Domain/Pinterest.Domain.csproj" />
+  <Project Path="Pinterest.Infrastructure/Pinterest.Infrastructure.csproj" />
 </Solution>
